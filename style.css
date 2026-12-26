@@ -1,0 +1,46 @@
+body {
+	background-color:peachpuff;
+	text-align: center;
+}
+
+h1 {
+	color:saddlebrown;
+}
+footer {
+	background-color: saddlebrown;
+	color:white;
+	padding: 10px;
+}
+table{
+	margin: auto;
+	border-collapse: collapse;
+}
+
+th, td {
+	border: 2px solid saddlebrown;
+	padding: 10px;
+}
+figure {
+	display: inline-block;
+	margin:10px;
+}
+nav a {
+	display: inline-block;
+	background-color: saddlebrown;
+	color: white;
+	text-decoration: none;
+	padding: 10px 15px;
+	margin: 4px;
+	border-radius: 20px;
+}
+
+img, textarea {
+	max-width:100%;
+	height: auto;
+}
+
+@media(max-width:600px) {
+	nav a {
+		display: block;
+	}
+}
